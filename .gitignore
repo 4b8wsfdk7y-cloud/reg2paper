@@ -1,0 +1,11 @@
+.DS_Store
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+output/*
+!output/.gitkeep
+*.docx
+*.html
+diagnostic_plots.png
+Rplots.pdf

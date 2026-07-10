@@ -1,0 +1,21 @@
+country,code,year,electoral_democracy_index
+Argentina,ARG,1990,0.733
+Argentina,ARG,2020,0.823
+Brazil,BRA,1990,0.713
+Brazil,BRA,2020,0.706
+China,CHN,1990,0.078
+China,CHN,2020,0.073
+Germany,DEU,1990,0.869
+Germany,DEU,2020,0.881
+India,IND,1990,0.679
+India,IND,2020,0.504
+Japan,JPN,1990,0.812
+Japan,JPN,2020,0.834
+Mexico,MEX,1990,0.435
+Mexico,MEX,2020,0.706
+South Africa,ZAF,1990,0.312
+South Africa,ZAF,2020,0.724
+United Kingdom,GBR,1990,0.824
+United Kingdom,GBR,2020,0.808
+United States,USA,1990,0.849
+United States,USA,2020,0.731
